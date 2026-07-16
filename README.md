@@ -87,7 +87,7 @@ Worked on large‑scale international projects for clients in Finland and Japan.
 ### **[Tampere University](https://www.tuni.fi/en), Finland**
 
 **MSc Data Science (Minor: Software, Web & Cloud Technologies)**  
-Completed ECTS: <img src="assets/completed-ects.svg" alt="80 / 120" height="16" style="vertical-align: -0.2em;" /><br>
+Completed ECTS: <sub><img src="assets/completed-ects.svg" alt="80 / 120" height="16" /></sub><br>
 2025 – Present  
 
 ### **[North South University](https://www.northsouth.edu/), Bangladesh**

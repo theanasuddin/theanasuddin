@@ -1,8 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="62" height="16" viewBox="0 0 62 16" role="img" aria-label="80 / 120">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="72" height="16" viewBox="0 0 72 16" role="img" aria-label="80 / 120">
   <style>
     text {
       fill: #1f2328;
-      font-family: Mona Sans VF, -apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
+      font-family: -apple-system, BlinkMacSystemFont, Segoe UI, Noto Sans, Helvetica, Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji;
       font-size: 16px;
     }
 
