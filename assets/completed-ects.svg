@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="54" height="16" viewBox="0 0 54 16" role="img" aria-label="80 / 120">
+  <style>
+    text {
+      fill: #111827;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      text {
+        fill: #f3f4f6;
+      }
+    }
+  </style>
+  <text x="0" y="50%" dominant-baseline="middle" font-family="Arial, Helvetica, sans-serif" font-size="14">80 / 120</text>
+</svg>
