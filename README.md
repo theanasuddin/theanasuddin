@@ -36,6 +36,29 @@ I'm currently expanding my expertise at the intersection of **software engineeri
 
 ## **Professional Experience**
 
+### **Research Assistant — [Tampere University](https://www.tuni.fi/en)**
+
+**Tampere, Finland | Full‑time | May 2026 – Present**  
+Research Assistant (Master's Thesis Research)
+
+**Summary**
+
+-   Research Assistant in the  [SECHA](https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha)  (Scaling EV Charging Solutions for New Values and Services in Collaboration Networks) project, a €4M  [Business Finland](https://www.businessfinland.fi/en/)  Co-Innovation initiative coordinated by  [Tampere University](https://www.tuni.fi/en)  in collaboration with  [VTT](https://www.vttresearch.com/en)  and  [LUT University](https://www.lut.fi/en). The project focuses on enabling scalable, intelligent, and interoperable EV charging ecosystems by integrating heterogeneous data sources across industrial and grid partners.  
+      
+    My work focuses on EV charging data interoperability, where I contribute to designing and prototyping data integration frameworks that unify diverse partner systems into a coherent, scalable data platform. The role combines applied research and systems engineering, with an emphasis on energy-efficient data management, interoperability standards, and real-world data pipeline design within smart energy ecosystems.
+
+**Responsibilities**
+
+-   Conduct research on EV charging data ecosystems, focusing on interoperability challenges across heterogeneous industrial and grid data sources.
+-   Analyze and map diverse data formats, schemas, and system architectures used by  [SECHA](https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha)  consortium partners, including companies and energy providers.
+-   Design and develop a proof-of-concept data pipeline to ingest, transform, and standardize EV charging data into a unified platform.
+-   Contribute to the development of a reference interoperability framework for EV charging data exchange across stakeholders in the energy ecosystem.
+-   Collaborate with the  [Database Systems Research Group](https://dbs-research.github.io/)  ([Tampere University](https://www.tuni.fi/en)) on data-intensive system design, energy-efficient data management, and scalable pipeline architectures.
+-   Engage with research and industry stakeholders within the  [SECHA](https://www.tuni.fi/en/tau/research/scaling-ev-charging-solutions-new-values-and-services-collaboration-networks-secha)  consortium to align technical solutions with real-world energy and mobility use cases.
+-   Support research outputs, including technical documentation, thesis work, and potential academic publications.
+
+----------
+
 ### **Software Engineer — [BJIT Ltd.](https://bjitgroup.com/)**
 
 **Dhaka, Bangladesh | Full‑time | Oct 2021 – Jun 2025**  
@@ -174,6 +197,18 @@ Deep RL agent trained on 50,000 episodes for 2D games
 Real‑time road, traffic & weather dashboard for Finland  
 **Tech:** React, Redux, Material UI, Recharts, Leaflet, Spring Boot, Docker, FMI & Digitraffic APIs
 
+#### **EduChat: Smart AI Tutor**
+
+EduChat is an AI enhanced learning support system integrated into Tampere University's Plussa LMS. It combines a Retrieval Augmented Generation (RAG) pipeline with an on premises Large Language Model (LLM) to deliver context aware assistance, conversational learning exercises and teacher oriented analytics.
+
+Our team continued development on top of the existing EduChat codebase and delivered several major features during the Spring 2026 iteration. These included an improved Chat Exercise configuration workflow, the EduLens teacher dashboard with keyword analytics, public channel engagement metrics, a notification and email workflow, multi format file support, and multiple usability improvements across the system.
+
+The project followed Scrum with six development sprints and a dedicated QA sprint. We expanded the automated test suite to around 500 test cases, improved frontend and backend stability, and ensured full integration with Plussa through LTI based authentication. The final system was deployed in the TUNI environment and validated through customer sprint reviews.
+
+Team size: 6
+My role: Test Manager responsible for test strategy, automated testing, documentation and feature development for public chat usability.  
+**Tech:** React, TypeScript, Vite, Material UI, Chart.js, Recharts, Django, Python, Django REST Framework, Django Channels, PostgreSQL, pgvector, Docker, Docker Compose, GitLab, VS Code, Postman, Thunder Client, Jest, React Testing Library, Django Test Framework, ESLint, Prettier, flake8, pylint, TUNI on premises LLM service, LTI authentication, Plussa LMS infrastructure
+
 ----------
 
 ### **Personal Projects**
@@ -187,6 +222,11 @@ A complete implementation of the classic dice game
 
 Java Swing‑based inventory & sales management system  
 **Tech:** Java, Swing, Apache Ant
+
+#### **[Cannon Craze](https://cannoncraze.vercel.app/)**
+
+A minimal neon-noir arcade cannon game. Pull, aim, release. Built with Processing, for desktop and Android  
+**Tech:** Processing, Java
 
 ----------
 
