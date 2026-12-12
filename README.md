@@ -72,7 +72,7 @@ A minimal neon-noir arcade cannon game. Pull, aim, release. Built for desktop an
 
 ## **Professional Experience**
 
-### **Research Assistant · [Tampere University](https://www.tuni.fi/en)**
+### **Research Assistant (Data Engineering) · [Tampere University](https://www.tuni.fi/en)**
 
 **Tampere, Finland · Full-time · May&nbsp;2026&nbsp;– Nov&nbsp;2026**
 
@@ -80,7 +80,7 @@ Master's thesis research in the [Database Systems Research Group](https://dbs-re
 
 - Built and deployed a metadata-driven interoperability framework on the university's Apache Spark, Delta Lake and Unity Catalog platform, integrating 3 structurally different sources into one canonical table
 - Designed a canonical data model for EV charging and power quality measurements from the needs of 7 SECHA stakeholders
-- Kept all vendor-specific logic in validated configuration: 8 of 11 tested source changes needed only a configuration edit, where the legacy pipeline needed compiled code
+- Kept all vendor-specific logic in validated configuration: 8 of 11 tested source changes needed only a configuration edit, while the legacy pipeline needed compiled code for 4 and could not express 2 at all
 - Transformed 72M+ source records into 359M standardized rows, with complete record accounting and idempotent reloads
 - Benchmarked local and commercial LLMs on drafting data mappings: documenting a source's naming conventions raised accuracy from 38–56% to 78–84%
 
@@ -170,6 +170,18 @@ I create content and answer applicants' questions to help prospective internatio
 - _[Finnish Friendships 101](https://blogs.tuni.fi/studentambassadors/studentlife/finnish-friendships-101/)_ (blog post)
 - _[Humans of TAU](https://www.instagram.com/tampereuni/p/DSaS-B0ir8X/)_ (Instagram carousel)
 - _[Finnish Phrases You'll Actually Use](https://www.instagram.com/reel/DUSq3ukCPX9/)_ (Instagram reel)
+
+### **International Student Tutor · [Tampere University](https://www.tuni.fi/en)**
+
+**Tampere, Finland · Part-time · Aug&nbsp;2026&nbsp;– Dec&nbsp;2026**
+
+Onboarding support for incoming exchange students: arrival and practical questions, Finnish student life and connecting with the university community.
+
+### **Conference Assistant · [ECER 2026](https://eera-ecer.de/conferences/ecer-2026-tampere)**
+
+**Tampere, Finland · Aug&nbsp;2026**
+
+Helped run the European Conference on Educational Research, with 3,600+ participants from more than 80 countries: reception, wayfinding, room preparation and technical support during sessions.
 
 ----------
 
